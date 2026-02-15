@@ -67,14 +67,16 @@ export const ArticleParamsForm = ({
 		});
 	};
 
-	const handleFontFamilyChange = (option: typeof fontFamilyOptions[number]) => {
+	const handleFontFamilyChange = (
+		option: (typeof fontFamilyOptions)[number]
+	) => {
 		setFormState((prev) => ({
 			...prev,
 			fontFamilyOption: option,
 		}));
 	};
 
-	const handleFontColorChange = (option: typeof fontColors[number]) => {
+	const handleFontColorChange = (option: (typeof fontColors)[number]) => {
 		setFormState((prev) => ({
 			...prev,
 			fontColor: option,
@@ -82,7 +84,7 @@ export const ArticleParamsForm = ({
 	};
 
 	const handleBackgroundColorChange = (
-		option: typeof backgroundColors[number]
+		option: (typeof backgroundColors)[number]
 	) => {
 		setFormState((prev) => ({
 			...prev,
@@ -90,14 +92,16 @@ export const ArticleParamsForm = ({
 		}));
 	};
 
-	const handleContentWidthChange = (option: typeof contentWidthArr[number]) => {
+	const handleContentWidthChange = (
+		option: (typeof contentWidthArr)[number]
+	) => {
 		setFormState((prev) => ({
 			...prev,
 			contentWidth: option,
 		}));
 	};
 
-	const handleFontSizeChange = (option: typeof fontSizeOptions[number]) => {
+	const handleFontSizeChange = (option: (typeof fontSizeOptions)[number]) => {
 		setFormState((prev) => ({
 			...prev,
 			fontSizeOption: option,
@@ -161,7 +165,7 @@ export const ArticleParamsForm = ({
 						selected={formState.contentWidth}
 						onChange={handleContentWidthChange}
 					/>
-					
+
 					<div className={styles.bottomContainer}>
 						<Button title='Сбросить' htmlType='reset' type='clear' />
 						<Button title='Применить' htmlType='submit' type='apply' />
